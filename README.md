@@ -1,5 +1,4 @@
 # Ex.No: 6               HOLT WINTERS METHOD
-### Date: 16.05.2026
 
 
 
